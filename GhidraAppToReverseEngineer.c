@@ -54,3 +54,13 @@ int main(void)
 }
 
 // Password Cracker: CSE@BUBT
+// 1. cd Documents 2. Select any file 3. ghrida
+// myProgram ekta file selected folder e rakha lagbe
+// 4. open new page and from function code make a c code
+// 4. nano reverse.c 5. after save code 6. gcc reverse.c -o myProgram
+// 7. ./myProgram
+// enter password: ultapalta dile access denied asbe
+// abar same kaj kore pass CSE@BUBT dile access granted asbe
+
+//  Tobe jei code ready korbo okhane pass onno kichuo hote pare. 
+// Tai pass ta dekhte hole ghrida theke code ta dekhte hobe.

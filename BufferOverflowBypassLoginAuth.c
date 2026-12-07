@@ -41,3 +41,13 @@ int main(void)
 
     return 0;
 }
+
+
+// Password Cracker: letmein
+// 1. cd Documents
+// 2. Select any file
+// 3. nano vuln_login_demo.c
+// 4. input code and save
+// 5. ./vuln_login_demo :- Enter password: letmein access granted
+// 6. ./vuln_login_demo :- Enter password: aaaaaaaaaaaaaaaaaaaa (20a) access granted
+// 7. ./vuln_login_demo :- Enter password: aaaaaaaaaaaaaaaaaaaaa (21a) access denied / segmentation fault

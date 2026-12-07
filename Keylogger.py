@@ -23,5 +23,12 @@ if __name__ == "__main__":
     with keyboard.Listener(on_press=on_press, on_release=on_release) as listener:
             listener.join()
             
+            
+# Process : Keylogger
+# 1. cd Documents 2. cd LabFinal 3. python3 -m venv venv 4. python3 -m venv venv 5. source venv/bin/activate 
+# 6.nano Keylogger.py 7. python3 Keylogger.py 
+# then type some keys and press ESC to stop the keylogger. Check keyfile.txt for the logged keys.
+
+
 
        
